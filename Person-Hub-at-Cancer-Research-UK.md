@@ -1,4 +1,3 @@
-# Person Hub at Cancer Research UK
 
 <img src="https://github.com/notbinary/discovery-template/blob/master/Assets/DiscoveryLogo.png" width=120px/>
 
