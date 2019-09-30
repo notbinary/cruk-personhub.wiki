@@ -10,23 +10,23 @@ This wiki contains documentation describing the [ ... ] Service. It is intended 
 
 [Read more...](Service-overview)
 
-## Policy & legislation
+## Strategy
 
-[Insert a brief overview of the policy & legislation that governs the service]
+[Insert a brief overview of the strategy that governs the service]
 
-[Read more...](Legislation-overview)
+[Read more...](strategy)
 
 ## Users
 
 [Insert a brief overview of the users of the service]
 
-[Read more...](User-personas-&-segments)
+[Read more...](User-stakeholders)
 
 ## Operations
 
 [Insert a brief overview of how the service operates]
 
-[Read more...](Volumes-&-metrics)
+[Read more...](operations)
 
 ## Technology
 
@@ -34,7 +34,7 @@ This wiki contains documentation describing the [ ... ] Service. It is intended 
 
 [Read more...](Technology-overview)
 
-## Data
+## Data architecture
 
 [Insert a brief overview of the data that the service manages and uses]
 
